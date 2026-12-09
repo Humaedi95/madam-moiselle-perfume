@@ -11,9 +11,9 @@ import os
 RECIPE = (
     "Madam Moiselle: 30ml alcohol: 3 drops orange, 2 mandarin, "
     "2 bergamot, 2 orange blossom; 2 Turkish rose, 2 jasmine, "
-    "1 ylang ylang, 1 mimosa; 2 patchouli, 2 vanilla, 1 vetiver, "
-    "1 tonka, 1 white musk, 1 opoponax. Rest 4 wks, shake weekly, "
-    "filter. Patch-test; avoid eyes, broken skin"
+    "1 ylang ylang, 1 mimosa; 2 patchouli, 1 vanilla, 1 vetiver, "
+    "1 tonka, 1 white musk, 1 opoponax. Age 4 wks, shake weekly, "
+    "strain. Patch-test; avoid eyes, broken skin"
 )
 
 
